@@ -1,14 +1,14 @@
 {
  "ADANIENT.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:16+00:00"
+   "retrieved_at": "2026-12-08T00:48:46+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:16+00:00",
-   "rows": 6064
+   "retrieved_at": "2026-12-08T00:48:46+00:00",
+   "rows": 6065
   },
   "statements": {
    "periods": {
@@ -24,14 +24,14 @@
  },
  "ADANIPORTS.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:16+00:00"
+   "retrieved_at": "2026-12-08T00:48:46+00:00"
   },
   "prices": {
    "first": "2007-11-27",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:16+00:00",
-   "rows": 4688
+   "retrieved_at": "2026-12-08T00:48:46+00:00",
+   "rows": 4689
   },
   "statements": {
    "periods": {
@@ -47,14 +47,14 @@
  },
  "APOLLOHOSP.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:16+00:00"
+   "retrieved_at": "2026-12-08T00:48:46+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:16+00:00",
-   "rows": 6062
+   "retrieved_at": "2026-12-08T00:48:46+00:00",
+   "rows": 6063
   },
   "statements": {
    "periods": {
@@ -70,14 +70,14 @@
  },
  "ASIANPAINT.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:16+00:00"
+   "retrieved_at": "2026-12-08T00:48:46+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:16+00:00",
-   "rows": 6062
+   "retrieved_at": "2026-12-08T00:48:46+00:00",
+   "rows": 6063
   },
   "statements": {
    "periods": {
@@ -93,14 +93,14 @@
  },
  "AXISBANK.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:17+00:00"
+   "retrieved_at": "2026-12-08T00:48:46+00:00"
   },
   "prices": {
    "first": "1998-11-27",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:17+00:00",
-   "rows": 6998
+   "retrieved_at": "2026-12-08T00:48:46+00:00",
+   "rows": 6999
   },
   "statements": {
    "periods": {
@@ -116,14 +116,14 @@
  },
  "BAJAJ-AUTO.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:17+00:00"
+   "retrieved_at": "2026-12-08T00:48:46+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:17+00:00",
-   "rows": 6065
+   "retrieved_at": "2026-12-08T00:48:46+00:00",
+   "rows": 6066
   },
   "statements": {
    "periods": {
@@ -139,14 +139,14 @@
  },
  "BAJAJFINSV.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:17+00:00"
+   "retrieved_at": "2026-12-08T00:48:46+00:00"
   },
   "prices": {
    "first": "2002-08-12",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:17+00:00",
-   "rows": 6031
+   "retrieved_at": "2026-12-08T00:48:46+00:00",
+   "rows": 6032
   },
   "statements": {
    "periods": {
@@ -162,14 +162,14 @@
  },
  "BAJFINANCE.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:17+00:00"
+   "retrieved_at": "2026-12-08T00:48:46+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:17+00:00",
-   "rows": 6062
+   "retrieved_at": "2026-12-08T00:48:46+00:00",
+   "rows": 6063
   },
   "statements": {
    "periods": {
@@ -185,14 +185,14 @@
  },
  "BEL.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:17+00:00"
+   "retrieved_at": "2026-12-08T00:48:47+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:17+00:00",
-   "rows": 6062
+   "retrieved_at": "2026-12-08T00:48:47+00:00",
+   "rows": 6063
   },
   "statements": {
    "periods": {
@@ -208,14 +208,14 @@
  },
  "BHARTIARTL.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:17+00:00"
+   "retrieved_at": "2026-12-08T00:48:47+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:17+00:00",
-   "rows": 6062
+   "retrieved_at": "2026-12-08T00:48:47+00:00",
+   "rows": 6063
   },
   "statements": {
    "periods": {
@@ -231,14 +231,14 @@
  },
  "BSE.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:17+00:00"
+   "retrieved_at": "2026-12-08T00:48:47+00:00"
   },
   "prices": {
    "first": "2017-02-03",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:17+00:00",
-   "rows": 2428
+   "retrieved_at": "2026-12-08T00:48:47+00:00",
+   "rows": 2429
   },
   "statements": {
    "periods": {
@@ -254,14 +254,14 @@
  },
  "CIPLA.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:17+00:00"
+   "retrieved_at": "2026-12-08T00:48:47+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:17+00:00",
-   "rows": 7759
+   "retrieved_at": "2026-12-08T00:48:47+00:00",
+   "rows": 7760
   },
   "statements": {
    "periods": {
@@ -277,14 +277,14 @@
  },
  "COALINDIA.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:18+00:00"
+   "retrieved_at": "2026-12-08T00:48:47+00:00"
   },
   "prices": {
    "first": "2010-11-04",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:18+00:00",
-   "rows": 3965
+   "retrieved_at": "2026-12-08T00:48:47+00:00",
+   "rows": 3966
   },
   "statements": {
    "periods": {
@@ -300,14 +300,14 @@
  },
  "DRREDDY.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:18+00:00"
+   "retrieved_at": "2026-12-08T00:48:47+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:18+00:00",
-   "rows": 7757
+   "retrieved_at": "2026-12-08T00:48:47+00:00",
+   "rows": 7758
   },
   "statements": {
    "periods": {
@@ -323,14 +323,14 @@
  },
  "EICHERMOT.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:18+00:00"
+   "retrieved_at": "2026-12-08T00:48:47+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:18+00:00",
-   "rows": 7757
+   "retrieved_at": "2026-12-08T00:48:47+00:00",
+   "rows": 7758
   },
   "statements": {
    "periods": {
@@ -346,14 +346,14 @@
  },
  "ETERNAL.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:18+00:00"
+   "retrieved_at": "2026-12-08T00:48:48+00:00"
   },
   "prices": {
    "first": "2021-07-23",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:18+00:00",
-   "rows": 1326
+   "retrieved_at": "2026-12-08T00:48:47+00:00",
+   "rows": 1327
   },
   "statements": {
    "periods": {
@@ -370,31 +370,31 @@
  "EURINR=X": {
   "prices": {
    "first": "2003-12-01",
-   "last": "2026-12-04",
+   "last": "2026-12-08",
    "mode": "full",
-   "retrieved_at": "2026-12-04T19:55:15+00:00",
-   "rows": 5970
+   "retrieved_at": "2026-12-08T00:48:45+00:00",
+   "rows": 5972
   }
  },
  "GBPINR=X": {
   "prices": {
    "first": "2006-05-16",
-   "last": "2026-12-04",
+   "last": "2026-12-08",
    "mode": "full",
-   "retrieved_at": "2026-12-04T19:55:16+00:00",
-   "rows": 5328
+   "retrieved_at": "2026-12-08T00:48:45+00:00",
+   "rows": 5330
   }
  },
  "GRASIM.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:18+00:00"
+   "retrieved_at": "2026-12-08T00:48:48+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:18+00:00",
-   "rows": 6062
+   "retrieved_at": "2026-12-08T00:48:48+00:00",
+   "rows": 6063
   },
   "statements": {
    "periods": {
@@ -410,14 +410,14 @@
  },
  "HCLTECH.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:18+00:00"
+   "retrieved_at": "2026-12-08T00:48:48+00:00"
   },
   "prices": {
    "first": "2002-08-12",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:18+00:00",
-   "rows": 6036
+   "retrieved_at": "2026-12-08T00:48:48+00:00",
+   "rows": 6037
   },
   "statements": {
    "periods": {
@@ -433,14 +433,14 @@
  },
  "HDFCBANK.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:18+00:00"
+   "retrieved_at": "2026-12-08T00:48:48+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:18+00:00",
-   "rows": 7760
+   "retrieved_at": "2026-12-08T00:48:48+00:00",
+   "rows": 7761
   },
   "statements": {
    "periods": {
@@ -456,14 +456,14 @@
  },
  "HDFCLIFE.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:18+00:00"
+   "retrieved_at": "2026-12-08T00:48:48+00:00"
   },
   "prices": {
    "first": "2017-11-17",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:18+00:00",
-   "rows": 2233
+   "retrieved_at": "2026-12-08T00:48:48+00:00",
+   "rows": 2234
   },
   "statements": {
    "periods": {
@@ -479,14 +479,14 @@
  },
  "HINDALCO.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:19+00:00"
+   "retrieved_at": "2026-12-08T00:48:48+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:19+00:00",
-   "rows": 7760
+   "retrieved_at": "2026-12-08T00:48:48+00:00",
+   "rows": 7761
   },
   "statements": {
    "periods": {
@@ -502,14 +502,14 @@
  },
  "HINDUNILVR.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:19+00:00"
+   "retrieved_at": "2026-12-08T00:48:48+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:19+00:00",
-   "rows": 7760
+   "retrieved_at": "2026-12-08T00:48:48+00:00",
+   "rows": 7761
   },
   "statements": {
    "periods": {
@@ -525,14 +525,14 @@
  },
  "ICICIBANK.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:19+00:00"
+   "retrieved_at": "2026-12-08T00:48:48+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:19+00:00",
-   "rows": 6062
+   "retrieved_at": "2026-12-08T00:48:48+00:00",
+   "rows": 6063
   },
   "statements": {
    "periods": {
@@ -548,14 +548,14 @@
  },
  "INDIGO.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:19+00:00"
+   "retrieved_at": "2026-12-08T00:48:48+00:00"
   },
   "prices": {
    "first": "2015-11-10",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:19+00:00",
-   "rows": 2731
+   "retrieved_at": "2026-12-08T00:48:48+00:00",
+   "rows": 2732
   },
   "statements": {
    "periods": {
@@ -571,14 +571,14 @@
  },
  "INFY.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:19+00:00"
+   "retrieved_at": "2026-12-08T00:48:49+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:19+00:00",
-   "rows": 7760
+   "retrieved_at": "2026-12-08T00:48:49+00:00",
+   "rows": 7761
   },
   "statements": {
    "periods": {
@@ -594,14 +594,14 @@
  },
  "ITC.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:19+00:00"
+   "retrieved_at": "2026-12-08T00:48:49+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:19+00:00",
-   "rows": 7757
+   "retrieved_at": "2026-12-08T00:48:49+00:00",
+   "rows": 7758
   },
   "statements": {
    "periods": {
@@ -617,14 +617,14 @@
  },
  "JIOFIN.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:19+00:00"
+   "retrieved_at": "2026-12-08T00:48:49+00:00"
   },
   "prices": {
    "first": "2023-08-21",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:19+00:00",
-   "rows": 811
+   "retrieved_at": "2026-12-08T00:48:49+00:00",
+   "rows": 812
   },
   "statements": {
    "periods": {
@@ -640,14 +640,14 @@
  },
  "JSWSTEEL.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:20+00:00"
+   "retrieved_at": "2026-12-08T00:48:49+00:00"
   },
   "prices": {
    "first": "2003-05-08",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:19+00:00",
-   "rows": 5842
+   "retrieved_at": "2026-12-08T00:48:49+00:00",
+   "rows": 5843
   },
   "statements": {
    "periods": {
@@ -663,14 +663,14 @@
  },
  "KOTAKBANK.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:20+00:00"
+   "retrieved_at": "2026-12-08T00:48:49+00:00"
   },
   "prices": {
    "first": "2001-07-02",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:20+00:00",
-   "rows": 6324
+   "retrieved_at": "2026-12-08T00:48:49+00:00",
+   "rows": 6325
   },
   "statements": {
    "periods": {
@@ -686,14 +686,14 @@
  },
  "LT.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:20+00:00"
+   "retrieved_at": "2026-12-08T00:48:49+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:20+00:00",
-   "rows": 6065
+   "retrieved_at": "2026-12-08T00:48:49+00:00",
+   "rows": 6066
   },
   "statements": {
    "periods": {
@@ -709,14 +709,14 @@
  },
  "M&M.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:20+00:00"
+   "retrieved_at": "2026-12-08T00:48:50+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:20+00:00",
-   "rows": 7758
+   "retrieved_at": "2026-12-08T00:48:49+00:00",
+   "rows": 7759
   },
   "statements": {
    "periods": {
@@ -732,14 +732,14 @@
  },
  "MARUTI.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:20+00:00"
+   "retrieved_at": "2026-12-08T00:48:50+00:00"
   },
   "prices": {
    "first": "2003-07-09",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:20+00:00",
-   "rows": 5798
+   "retrieved_at": "2026-12-08T00:48:49+00:00",
+   "rows": 5799
   },
   "statements": {
    "periods": {
@@ -755,14 +755,14 @@
  },
  "MAXHEALTH.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:20+00:00"
+   "retrieved_at": "2026-12-08T00:48:50+00:00"
   },
   "prices": {
    "first": "2020-08-21",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:20+00:00",
-   "rows": 1555
+   "retrieved_at": "2026-12-08T00:48:49+00:00",
+   "rows": 1556
   },
   "statements": {
    "periods": {
@@ -778,14 +778,14 @@
  },
  "NESTLEIND.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:20+00:00"
+   "retrieved_at": "2026-12-08T00:48:50+00:00"
   },
   "prices": {
    "first": "2002-08-12",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:20+00:00",
-   "rows": 6035
+   "retrieved_at": "2026-12-08T00:48:50+00:00",
+   "rows": 6036
   },
   "statements": {
    "periods": {
@@ -801,14 +801,14 @@
  },
  "NTPC.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:20+00:00"
+   "retrieved_at": "2026-12-08T00:48:50+00:00"
   },
   "prices": {
    "first": "2004-11-05",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:20+00:00",
-   "rows": 5451
+   "retrieved_at": "2026-12-08T00:48:50+00:00",
+   "rows": 5452
   },
   "statements": {
    "periods": {
@@ -824,14 +824,14 @@
  },
  "ONGC.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:21+00:00"
+   "retrieved_at": "2026-12-08T00:48:50+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:20+00:00",
-   "rows": 7757
+   "retrieved_at": "2026-12-08T00:48:50+00:00",
+   "rows": 7758
   },
   "statements": {
    "periods": {
@@ -847,14 +847,14 @@
  },
  "POWERGRID.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:21+00:00"
+   "retrieved_at": "2026-12-08T00:48:50+00:00"
   },
   "prices": {
    "first": "2007-10-05",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:21+00:00",
-   "rows": 4724
+   "retrieved_at": "2026-12-08T00:48:50+00:00",
+   "rows": 4725
   },
   "statements": {
    "periods": {
@@ -870,14 +870,14 @@
  },
  "RELIANCE.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:21+00:00"
+   "retrieved_at": "2026-12-08T00:48:50+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:21+00:00",
-   "rows": 7757
+   "retrieved_at": "2026-12-08T00:48:50+00:00",
+   "rows": 7758
   },
   "statements": {
    "periods": {
@@ -893,14 +893,14 @@
  },
  "SBILIFE.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:21+00:00"
+   "retrieved_at": "2026-12-08T00:48:50+00:00"
   },
   "prices": {
    "first": "2017-10-03",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:21+00:00",
-   "rows": 2265
+   "retrieved_at": "2026-12-08T00:48:50+00:00",
+   "rows": 2266
   },
   "statements": {
    "periods": {
@@ -916,14 +916,14 @@
  },
  "SBIN.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:21+00:00"
+   "retrieved_at": "2026-12-08T00:48:51+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:21+00:00",
-   "rows": 7758
+   "retrieved_at": "2026-12-08T00:48:50+00:00",
+   "rows": 7759
   },
   "statements": {
    "periods": {
@@ -939,14 +939,14 @@
  },
  "SHRIRAMFIN.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:21+00:00"
+   "retrieved_at": "2026-12-08T00:48:51+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:21+00:00",
-   "rows": 6065
+   "retrieved_at": "2026-12-08T00:48:50+00:00",
+   "rows": 6066
   },
   "statements": {
    "periods": {
@@ -962,14 +962,14 @@
  },
  "SUNPHARMA.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:22+00:00"
+   "retrieved_at": "2026-12-08T00:48:51+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:21+00:00",
-   "rows": 7760
+   "retrieved_at": "2026-12-08T00:48:51+00:00",
+   "rows": 7761
   },
   "statements": {
    "periods": {
@@ -985,14 +985,14 @@
  },
  "TATACONSUM.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:22+00:00"
+   "retrieved_at": "2026-12-08T00:48:51+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:21+00:00",
-   "rows": 7757
+   "retrieved_at": "2026-12-08T00:48:51+00:00",
+   "rows": 7758
   },
   "statements": {
    "periods": {
@@ -1008,14 +1008,14 @@
  },
  "TATASTEEL.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:22+00:00"
+   "retrieved_at": "2026-12-08T00:48:51+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:22+00:00",
-   "rows": 7760
+   "retrieved_at": "2026-12-08T00:48:51+00:00",
+   "rows": 7761
   },
   "statements": {
    "periods": {
@@ -1031,14 +1031,14 @@
  },
  "TCS.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:22+00:00"
+   "retrieved_at": "2026-12-08T00:48:51+00:00"
   },
   "prices": {
    "first": "2002-08-12",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:22+00:00",
-   "rows": 6033
+   "retrieved_at": "2026-12-08T00:48:51+00:00",
+   "rows": 6034
   },
   "statements": {
    "periods": {
@@ -1054,14 +1054,14 @@
  },
  "TECHM.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:22+00:00"
+   "retrieved_at": "2026-12-08T00:48:52+00:00"
   },
   "prices": {
    "first": "2006-08-28",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "full",
-   "retrieved_at": "2026-12-04T19:55:22+00:00",
-   "rows": 4999
+   "retrieved_at": "2026-12-08T00:48:51+00:00",
+   "rows": 5000
   },
   "statements": {
    "periods": {
@@ -1077,14 +1077,14 @@
  },
  "TITAN.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:22+00:00"
+   "retrieved_at": "2026-12-08T00:48:51+00:00"
   },
   "prices": {
    "first": "1996-01-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:22+00:00",
-   "rows": 7760
+   "retrieved_at": "2026-12-08T00:48:51+00:00",
+   "rows": 7761
   },
   "statements": {
    "periods": {
@@ -1100,14 +1100,14 @@
  },
  "TMPV.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:22+00:00"
+   "retrieved_at": "2026-12-08T00:48:52+00:00"
   },
   "prices": {
    "first": "1991-01-02",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:22+00:00",
-   "rows": 9063
+   "retrieved_at": "2026-12-08T00:48:52+00:00",
+   "rows": 9064
   },
   "statements": {
    "periods": {
@@ -1123,14 +1123,14 @@
  },
  "TRENT.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:22+00:00"
+   "retrieved_at": "2026-12-08T00:48:52+00:00"
   },
   "prices": {
    "first": "2002-07-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:22+00:00",
-   "rows": 6062
+   "retrieved_at": "2026-12-08T00:48:52+00:00",
+   "rows": 6063
   },
   "statements": {
    "periods": {
@@ -1146,14 +1146,14 @@
  },
  "ULTRACEMCO.NS": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:23+00:00"
+   "retrieved_at": "2026-12-08T00:48:52+00:00"
   },
   "prices": {
    "first": "2002-08-12",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:22+00:00",
-   "rows": 6032
+   "retrieved_at": "2026-12-08T00:48:52+00:00",
+   "rows": 6033
   },
   "statements": {
    "periods": {
@@ -1170,31 +1170,31 @@
  "USDINR=X": {
   "prices": {
    "first": "2003-12-01",
-   "last": "2026-12-04",
+   "last": "2026-12-08",
    "mode": "full",
-   "retrieved_at": "2026-12-04T19:55:15+00:00",
-   "rows": 5968
+   "retrieved_at": "2026-12-08T00:48:45+00:00",
+   "rows": 5970
   }
  },
  "^NSEI": {
   "info": {
-   "retrieved_at": "2026-12-04T19:55:15+00:00"
+   "retrieved_at": "2026-12-08T00:48:44+00:00"
   },
   "prices": {
    "first": "2007-09-17",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "mode": "incremental",
-   "retrieved_at": "2026-12-04T19:55:14+00:00",
-   "rows": 4713
+   "retrieved_at": "2026-12-08T00:48:44+00:00",
+   "rows": 4714
   }
  },
  "_last_run": {
   "failures": {},
-  "finished_at": "2026-12-04T19:55:23+00:00",
-  "seconds": 8.6,
+  "finished_at": "2026-12-08T00:48:52+00:00",
+  "seconds": 8.1,
   "universe": {
    "count": 50,
-   "retrieved_at": "2026-12-04T19:55:14+00:00",
+   "retrieved_at": "2026-12-08T00:48:44+00:00",
    "source": "https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv",
    "stale": false
   }
