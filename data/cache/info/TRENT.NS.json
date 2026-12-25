@@ -26,9 +26,9 @@
  "payoutRatio": 0.1125,
  "fiftyTwoWeekHigh": 4338.4,
  "fiftyTwoWeekLow": 2183.6667,
- "fiftyDayAverage": 3135.478,
- "twoHundredDayAverage": 2905.929,
- "averageVolume": 1204767,
+ "fiftyDayAverage": 3140.524,
+ "twoHundredDayAverage": 2910.1184,
+ "averageVolume": 1198198,
  "regularMarketPrice": 3211.0,
  "previousClose": 3203.5,
  "ebitda": 33076000768,
@@ -45,5 +45,5 @@
  "recommendationKey": "buy",
  "lastFiscalYearEnd": 1774915200,
  "mostRecentQuarter": 1790726400,
- "_retrieved_at": "2026-12-24T17:57:19+00:00"
+ "_retrieved_at": "2026-12-25T17:57:29+00:00"
 }

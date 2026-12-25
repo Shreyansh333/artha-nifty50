@@ -26,9 +26,9 @@
  "payoutRatio": 0.15529999,
  "fiftyTwoWeekHigh": 1176.4,
  "fiftyTwoWeekLow": 787.9,
- "fiftyDayAverage": 1049.789,
- "twoHundredDayAverage": 995.5167,
- "averageVolume": 8138065,
+ "fiftyDayAverage": 1051.647,
+ "twoHundredDayAverage": 996.739,
+ "averageVolume": 8100940,
  "regularMarketPrice": 1075.0,
  "previousClose": 1087.0,
  "totalDebt": 4326951485440,
@@ -44,5 +44,5 @@
  "recommendationKey": "buy",
  "lastFiscalYearEnd": 1774915200,
  "mostRecentQuarter": 1790726400,
- "_retrieved_at": "2026-12-24T17:56:56+00:00"
+ "_retrieved_at": "2026-12-25T17:57:24+00:00"
 }

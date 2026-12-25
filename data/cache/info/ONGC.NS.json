@@ -21,14 +21,14 @@
  "priceToBook": 0.680026,
  "trailingEps": 39.48,
  "bookValue": 318.429,
- "dividendYield": 9.75,
+ "dividendYield": 9.81,
  "trailingAnnualDividendYield": 0.06998944,
  "payoutRatio": 0.3369,
  "fiftyTwoWeekHigh": 307.5,
  "fiftyTwoWeekLow": 214.18,
- "fiftyDayAverage": 224.7188,
- "twoHundredDayAverage": 247.66525,
- "averageVolume": 11268489,
+ "fiftyDayAverage": 224.6096,
+ "twoHundredDayAverage": 247.42094,
+ "averageVolume": 11278306,
  "regularMarketPrice": 216.54,
  "previousClose": 217.89,
  "ebitda": 1010563874816,
@@ -45,5 +45,5 @@
  "recommendationKey": "buy",
  "lastFiscalYearEnd": 1774915200,
  "mostRecentQuarter": 1790726400,
- "_retrieved_at": "2026-12-24T17:57:12+00:00"
+ "_retrieved_at": "2026-12-25T17:57:28+00:00"
 }
