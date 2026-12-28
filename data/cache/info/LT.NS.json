@@ -28,9 +28,9 @@
  "fiftyTwoWeekLow": 3288.1,
  "fiftyDayAverage": 4067.386,
  "twoHundredDayAverage": 3963.9785,
- "averageVolume": 1958419,
+ "averageVolume": 1968366,
  "regularMarketPrice": 4220.0,
- "previousClose": 4285.4,
+ "previousClose": 4220.0,
  "ebitda": 356954406912,
  "totalDebt": 1403004256256,
  "totalCash": 974347632640,
@@ -41,9 +41,9 @@
  "revenueGrowth": 0.169,
  "earningsGrowth": 0.325,
  "heldPercentInsiders": 0.18365999,
- "heldPercentInstitutions": 0.50338,
+ "heldPercentInstitutions": 0.5029,
  "recommendationKey": "strong_buy",
  "lastFiscalYearEnd": 1774915200,
  "mostRecentQuarter": 1790726400,
- "_retrieved_at": "2026-12-25T17:57:27+00:00"
+ "_retrieved_at": "2026-12-28T21:42:47+00:00"
 }
